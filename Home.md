@@ -6,7 +6,7 @@ Integrantes:
 * Julian Borrero
 * William Ravelo M
 
-Pruebas Automaticas - Universidad de los Andes.
+Pruebas Automáticas - Universidad de los Andes.
 
 ## Aplicaciones
 
