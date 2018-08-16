@@ -5,6 +5,8 @@
 3. Definir aspectos iniciales de la estrategia general de pruebas para el proyecto.
 4. Realizar el primer avance de diseño para la construcción de una herramienta de pruebas automatizada.
 
+
+
 ## Presupuesto
 
 * El equipo de trabajo está conformado por tres (3) personas con disponibilidad semanal de 9 horas.
@@ -13,9 +15,12 @@
 * Las aplicaciones objeto de pruebas son proyectos open source que no generan costo.
 
 
+
 ## Niveles y tipos de pruebas
 
 Se acuerda con el equipo la realización de **Pruebas de Sistema**, enfocadas en lo **funcional**.  Los tipos de prueba que se realizan en este sprint serán **manuales (exploratorias)** y automáticas soportando un porcentaje de la funcionalidad.
+
+
 
 
 ## Descripción de las aplicaciones bajo pruebas
