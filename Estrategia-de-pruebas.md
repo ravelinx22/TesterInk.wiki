@@ -15,7 +15,7 @@
 
 ## Niveles y tipos de pruebas
 
-Se acuerda con el equipo la realización de Pruebas de Sistema, enfocadas en lo funcional.  Los tipos de prueba que se realizan en este sprint serán manuales (exploratorias) y automáticas soportando un porcentaje de la funcionalidad.
+Se acuerda con el equipo la realización de **Pruebas de Sistema**, enfocadas en lo **funcional**.  Los tipos de prueba que se realizan en este sprint serán **manuales (exploratorias)** y automáticas soportando un porcentaje de la funcionalidad.
 
 
 ## Descripción de las aplicaciones bajo pruebas
