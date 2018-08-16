@@ -1,4 +1,5 @@
-# [TesterInk]([[Home]])
+# TesterInk
+### [[Home]]
 
 ## Conceptos Básicos Sprint 1
 ### [[Estrategia de pruebas]]
