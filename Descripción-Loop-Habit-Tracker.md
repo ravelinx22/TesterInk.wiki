@@ -1,5 +1,4 @@
 ![Loop Habit Tracker](https://github.com/iSoron/uhabits/raw/dev/screenshots/thumbs/uhabits1.png)
-![Loop Habit Tracker](https://github.com/iSoron/uhabits/raw/dev/screenshots/thumbs/uhabits4.png)
 ![Loop Habit Tracker](https://github.com/iSoron/uhabits/raw/dev/screenshots/thumbs/uhabits3.png)
 
 ### Descripción
