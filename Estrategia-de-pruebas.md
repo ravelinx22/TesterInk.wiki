@@ -1,3 +1,14 @@
+## Objetivos
+
+1. Realizar pruebas exploratorias de las aplicaciones seleccionadas.
+2. Recopilar información funcional y técnica de cada aplicación que será objeto de pruebas en el proyecto.
+3. Definir aspectos iniciales de la estrategia general de pruebas para el proyecto.
+
+
+## Presupuesto
+
+
+
 En resumen una estrategia de pruebas debe incluir:
 
 * Descripción de la app bajo pruebas (incluyendo una descripción de la arquitectura de la app)
