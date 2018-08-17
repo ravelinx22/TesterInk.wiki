@@ -34,7 +34,7 @@
 | Caso de prueba      | Exportar una lista larga de hábitos |
 |---------------------|---------------------------------------------------------------|
 | Recursos requeridos | 1 Celular Android, 1 Ingeniero                                                              |
-| Resultado           | Se creo archivo CSV correctamente y se envió por gmail        |
+| Resultado           | Se creo archivo Zip correctamente y se envió por gmail        |
 | Imagen              |                                                               |
 
 | Caso de prueba      | Importar una lista larga de hábitos |
