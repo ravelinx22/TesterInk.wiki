@@ -29,3 +29,4 @@ Se encuentra pendiente la configuración de la línea base de herramientas para 
 
 ### Casos de prueba 
 
+https://www.dropbox.com/s/2haehskgcestt45/ExploracionCalendula.pdf?dl=0
