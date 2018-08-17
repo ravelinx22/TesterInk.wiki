@@ -4,4 +4,5 @@
 ### Conceptos Básicos Sprint 1
 * #### [[Estrategia de pruebas]]
 * #### Exploraciones
+  * ##### [Loop Habit Tracker](https://github.com/ravelinx22/TesterInk/wiki/Pruebas-de-exploraci%C3%B3n-Loop-Habit-Tracker)
 * #### Diseño de la aplicación
