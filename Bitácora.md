@@ -1,6 +1,6 @@
 ## Semana 1
 
-Durante la semana 1 se realizarons las siguientes actividades:
+Durante la semana 1 se realizáron las siguientes actividades:
 
 * Se formo el grupo de trabajo.
 * Se creo el repositorio en Github.
