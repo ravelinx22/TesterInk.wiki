@@ -9,6 +9,15 @@ Ademas de la interfaz principal Loop habit tracker cuenta con diferentes widgets
 
 Código fuente: [Link](https://github.com/iSoron/uhabits) 
 
+### Arquitectura
+
+La aplicación esta desarrollada en Kotlin 1.2.41. haciendo uso del patron arquitectónico MVC. Se utiliza SQLite como base de datos dentro del teléfono y un servidor con el cual se hace Sync por medio de sockets. Se necesitan los siguientes permisos:
+
+* android.permission.VIBRATE
+* android.permission.RECEIVE_BOOT_COMPLETED
+* android.permission.INTERNET
+* android.permission.ACCESS_NETWORK_STATE
+
 ### Funcionalidades
 
 * Crear un nuevo hábito.
@@ -27,5 +36,3 @@ Código fuente: [Link](https://github.com/iSoron/uhabits)
 * Importar datos de un backup.
 * Reparar base de datos.
 * Ver información asociada a la aplicación
-
-### Arquitectura
