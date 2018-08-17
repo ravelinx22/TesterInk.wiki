@@ -1,6 +1,6 @@
 # TesterInk
-#### [[Home]]
-#### [[Bitácora]]
+[[Home]]
+[[Bitácora]]
 ## Conceptos Básicos Sprint 1
 * [[Estrategia de pruebas]]
 * Exploraciones
