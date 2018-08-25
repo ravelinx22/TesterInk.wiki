@@ -1,3 +1,5 @@
+### Casos de prueba
+
 | Caso de prueba      | Crear producto                                                                                                      |
 |---------------------|---------------------------------------------------------------------------------------------------------------------|
 | Recursos requeridos | 1 computador, 1 ingeniero                                                                                           |
