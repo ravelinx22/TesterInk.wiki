@@ -27,7 +27,7 @@ Se acuerda con el equipo la realización de **Pruebas de Sistema**, enfocadas en
 
 | Aplicación | Tipo | URL |
 | ------------- |:-------------:| :-------------:|
-|PRESTASHOP|(https://github.com/ravelinx22/TesterInk/wiki/Pruebas-de-Exploraci%C3%B3n-PrestaShop-Web)Aplicación Web|https://github.com/PrestaShop/PrestaShop.git|
+|[PRESTASHOP](https://github.com/ravelinx22/TesterInk/wiki/Pruebas-de-Exploraci%C3%B3n-PrestaShop-Web)|Aplicación Web|https://github.com/PrestaShop/PrestaShop.git|
 |[CALENDULA](https://github.com/ravelinx22/TesterInk/wiki/Pruebas-de-Exploraci%C3%B3n-Software-Calendula)|Aplicación Android|https://github.com/citiususc/calendula|
 |[LOOP HABIT TRACKER](https://github.com/ravelinx22/TesterInk/wiki/Descripci%C3%B3n-Loop-Habit-Tracker)|Aplicación Android|https://github.com/iSoron/uhabits.git|
 
