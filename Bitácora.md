@@ -14,3 +14,7 @@ En la semana 2 se realizo el micro-sprint 1 en el que se planeó la estrategia d
 ## Semana 3
 
 El primer día de la semana el equipo decidió realizar el taller 2 de manera individual para capacitarse sobre las herramientas sugeridas para pruebas "end to end".  La estrategia del equipo se orienta hacia la ejecución de pruebas a nivel de sistema sobre la aplicación web PrestaShop, para lo cual se decide realizar primero pruebas exploratorias para conocer las funcionalidades de la aplicación; con este fin cada miembro del equipo inicia la instalación de la aplicación en sus equipos.  La versión instalada de prestashop es la 1.7.4.2.
+
+## Semana 4
+
+El equipo se reunió el dia 28 de agosto para coordinar cual va ser la estructura de la aplicación. Se decidió utilizar una pagina web en la que el usuario pueda subir un archivo javascript con sus pruebas personalizadas y la plataforma las ejecuta por debajo haciendo uso de Cypress para luego mostrarle al usuario un reporte con los resultados. Se pensó utilizar mocha como generador de estos reportes de cypress.  
