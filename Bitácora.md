@@ -18,3 +18,5 @@ El primer día de la semana el equipo decidió realizar el taller 2 de manera in
 ## Semana 4
 
 El equipo se reunió el dia 28 de agosto para coordinar cual va ser la estructura de la aplicación. Se decidió utilizar una pagina web en la que el usuario pueda subir un archivo javascript con sus pruebas personalizadas y la plataforma las ejecuta por debajo haciendo uso de Cypress para luego mostrarle al usuario un reporte con los resultados. Se pensó utilizar mocha como generador de estos reportes de cypress.  
+
+El día jueves de esta semana escogimos utilizar Nightwatch como alternativa a Cypress ya que esta permite correr los E2E tests de forma headless y paralela por medio de varios browsers, mientras que Cypress solo permite un browser a la vez. Por otro lado escogimos mocha y mochaawesome como reporter generando htmls de resultados para set de pruebas en cada browser (Chrome, Firefox, Safari, Edge)
