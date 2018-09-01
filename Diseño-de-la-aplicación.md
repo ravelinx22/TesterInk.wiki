@@ -11,4 +11,12 @@ En esta versión inicial la TesterInk-Tool ejecutará pruebas WEB de tipo end to
 
 # DIAGRAMA DE ARQUITECTURA
 
-![](https://image.ibb.co/bAK0Qz/Untitled_Diagram.png)
+![](https://image.ibb.co/fZouLK/Arquitectura.png)
+
+Front. Componente utilizado para la interface gráfica de la aplicación, en este componente se presentaran la capa visual para registrar, configurar pruebas y consultar resultados.  Tiene dependencia con el TesterInk Core para acceso a datos y el Reporter para consulta de reportes generados.
+
+TesterInkCore. Componente que proporciona la capa de acceso a datos y la lógica de negocio para la configuración de las pruebas.  Se comunica con el Aprovisionador para realizar las tareas de instalación de los frameworks de pruebas necesarios y utiliza el TesterInkDB para registro de datos.
+
+Ejecutor. Componente encargado de ejecutar las pruebas de registradas.
+
+Aprovisionar. Componente encargado de instalar en la maquina los framework de pruebas necesarios y los browser registrados en cada set de automatización.
