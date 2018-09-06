@@ -6,7 +6,7 @@
 
 ### Móvil
 
-Para las aplicaciones móviles se realizaron pruebas de monkey testing haciendo uso de el SDK de android descargado gracias a Android Studio al igual que adb. Las pruebas se realizaron en un Nexus 5 con Android Oreo. Para iniciar la maquina virtual se corrió el siguiente comando en la ruta  ~/Library/Android/sdk/tools:
+Para las aplicaciones móviles se realizaron pruebas de monkey testing haciendo uso de el SDK de android descargado gracias a Android Studio al igual que adb. Las pruebas se realizaron en un Nexus 5 con Android Oreo. Para iniciar la maquina virtual se corrió el siguiente comando en la ruta  ***~/Library/Android/sdk/tools***:
 
 ````
 ./emulator -avd NOMBRE_VIRTUAL_DEVICE
