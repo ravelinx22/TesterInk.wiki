@@ -27,8 +27,8 @@ adb shell monkey -p es.usc.citius.servando.calendula -v 10000
 
 Un video de ejemplo de la ejecución de las pruebas sobre la aplicación se muestra a continuación:
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=YuVDI5jFGcM
-" target="_blank"><img src="http://img.youtube.com/vi/YuVDI5jFGcM/0.jpg" 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=RUPkAGgR0y8
+" target="_blank"><img src="http://img.youtube.com/vi/RUPkAGgR0y8/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="440" height="320" border="10" /></a>
 
 #### Loop Habit Tracker
@@ -41,6 +41,6 @@ adb shell monkey -p org.isoron.uhabits -v 10000
 
 Un video de ejemplo de la ejecución de las pruebas sobre la aplicación se muestra a continuación:
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=RUPkAGgR0y8
-" target="_blank"><img src="http://img.youtube.com/vi/RUPkAGgR0y8/0.jpg" 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=YuVDI5jFGcM
+" target="_blank"><img src="http://img.youtube.com/vi/YuVDI5jFGcM/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="440" height="320" border="10" /></a>
