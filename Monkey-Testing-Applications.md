@@ -4,6 +4,12 @@
 
 #### Prestashop
 
+A esta aplicación web se le realizacon pruebas de Monkey Testing utilizando Gremlin.JS, tal y como estaba solicitado en el taller se realizó la personalización del Gremlin haciendo que solo se hiciera entrada de texto en campos de ingreso(TextArea, TextInput y Number) y clicks, también se le dió prioridad al Gremlin de Clicks sobre el de ingreso de texto.
+
+Un pequeño video de la ejecución de esta prueba se puede observar en 
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/MAuD2CqBeDQ" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+
 ### Móvil
 
 Para las aplicaciones móviles se realizaron pruebas de monkey testing haciendo uso de el SDK de android descargado gracias a Android Studio al igual que adb. Las pruebas se realizaron en un Nexus 5 con Android Oreo. Para iniciar la maquina virtual se corrió el siguiente comando en la ruta  ***~/Library/Android/sdk/tools***:
