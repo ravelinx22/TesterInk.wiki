@@ -8,7 +8,10 @@ A esta aplicación web se le realizacon pruebas de Monkey Testing utilizando Gre
 
 Un pequeño video de la ejecución de esta prueba se puede observar en 
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/MAuD2CqBeDQ" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=MAuD2CqBeDQ
+" target="_blank"><img src="http://img.youtube.com/vi/MAuD2CqBeDQ/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="440" height="320" border="10" /></a>
 
 ### Móvil
 
