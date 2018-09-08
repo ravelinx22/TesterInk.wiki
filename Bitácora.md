@@ -20,3 +20,7 @@ El primer día de la semana el equipo decidió realizar el taller 2 de manera in
 El equipo se reunió el dia 28 de agosto para coordinar cual va ser la estructura de la aplicación. Se decidió utilizar una pagina web en la que el usuario pueda subir un archivo javascript con sus pruebas personalizadas y la plataforma las ejecuta por debajo haciendo uso de Cypress para luego mostrarle al usuario un reporte con los resultados. Se pensó utilizar mocha como generador de estos reportes de cypress.  
 
 El día jueves de esta semana escogimos utilizar Nightwatch como alternativa a Cypress ya que esta permite correr los E2E tests de forma headless y paralela por medio de varios browsers, mientras que Cypress solo permite un browser a la vez. Por otro lado escogimos mocha y mochaawesome como reporter generando htmls de resultados para set de pruebas en cada browser (Chrome, Firefox, Safari, Edge)
+
+## Semana 5
+
+Para esta semana se realizaron pruebas del tipo random para las aplicaciones móviles y las web. Por otro a partir de la retroalimentación recibida en la semana 4 procedimos a empezar a implementar contenedoras de docker en la que podamos correr las pruebas E2E. Logramos crear una contenedora de docker que tuviera en su ambiente Cypress y chrome instalado al igual que una archivo de pruebas que se ejecuta al ser creada. 
