@@ -34,6 +34,10 @@ calabash-android run ../Calendula.apk
 
 Un video de ejemplo de la ejecución de las pruebas sobre la aplicación se muestra a continuación:
 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=l1oL4XIICwA
+" target="_blank"><img src="http://img.youtube.com/vi/l1oL4XIICwA/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="440" height="320" border="10" /></a>
+
 #### Loop Habit Tracker
 
 Para Loop Habit Tracker se hicieron pruebas sobre la creación y modificación de un habito. Para iniciar las pruebas sobre la aplicación se tiene que correr el siguiente comando en la carpeta ***~/TesterInk/LoopHabitTracker/BDT***:
@@ -43,3 +47,7 @@ calabash-android run ../LoopHabit.apk
 ```
 
 Un video de ejemplo de la ejecución de las pruebas sobre la aplicación se muestra a continuación:
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=l7xOtc1rIfY
+" target="_blank"><img src="http://img.youtube.com/vi/l7xOtc1rIfY/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="440" height="320" border="10" /></a>
