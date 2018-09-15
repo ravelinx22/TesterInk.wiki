@@ -4,6 +4,8 @@
 
 #### Prestashop
 
+Para Prestashop se utilizo Cucumber de forma similar a como se realizo para el Taller, las pruebas y configuracion de Cucumber estan en ~/TesterInk/Prestashop/BDT/cucumber-webdriverio
+
 ### Móvil
 
 Para las aplicaciones móviles se realizaron pruebas de BDD haciendo uso de el SDK de android descargado gracias a Android Studio al igual que calabash-android. Las pruebas se realizaron en un Nexus 5 con Android Oreo. Para iniciar la maquina virtual se corrió el siguiente comando en la ruta  ***~/Library/Android/sdk/tools***:
