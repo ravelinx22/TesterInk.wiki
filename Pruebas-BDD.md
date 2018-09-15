@@ -4,7 +4,14 @@
 
 #### Prestashop
 
-Para Prestashop se utilizo Cucumber de forma similar a como se realizo para el Taller, las pruebas y configuracion de Cucumber estan en ~/TesterInk/Prestashop/BDT/cucumber-webdriverio
+Para Prestashop se utilizo Cucumber de forma similar a como se realizo para el Taller, las pruebas y configuracion de Cucumber estan en ***~/TesterInk/Prestashop/BDT/cucumber-webdriverio***
+
+
+Un video de estar pruebas esta en :
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=WiNX7RygvyI
+" target="_blank"><img src="http://img.youtube.com/vi/WiNX7RygvyI/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="440" height="320" border="10" /></a>
 
 ### Móvil
 
