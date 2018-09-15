@@ -24,3 +24,7 @@ El día jueves de esta semana escogimos utilizar Nightwatch como alternativa a C
 ## Semana 5
 
 Para esta semana se realizaron pruebas del tipo random para las aplicaciones móviles y las web. Por otro a partir de la retroalimentación recibida en la semana 4 procedimos a empezar a implementar contenedoras de docker en la que podamos correr las pruebas E2E. Logramos crear una contenedora de docker que tuviera en su ambiente Cypress y chrome instalado al igual que una archivo de pruebas que se ejecuta al ser creada. 
+
+## Semana 6
+
+Esta semana realizamos BDD Testing para las aplicaciones móviles y web haciendo uso de calabash y cucumber. Por otro lado continuamos con nuestro desarrollo con docker haciendo una contenedora en la que podemos desplegar pruebas E2E con Nightwatch. Usamos Nightwatch ya que como decidimos en la semana 2, vamos utilizar este framework ya que nos facilita correr pruebas en diferentes browsers.
