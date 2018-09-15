@@ -6,6 +6,40 @@
 
 ### Móvil
 
+Para las aplicaciones móviles se realizaron pruebas de BDD haciendo uso de el SDK de android descargado gracias a Android Studio al igual que calabash-android. Las pruebas se realizaron en un Nexus 5 con Android Oreo. Para iniciar la maquina virtual se corrió el siguiente comando en la ruta  ***~/Library/Android/sdk/tools***:
+
+````
+./emulator -avd NOMBRE_VIRTUAL_DEVICE
+````
+
+Y para ver los nombres de virtual devices disponibles se corrió el siguiente comando:
+
+````
+./emulator -list-avds
+````
+
+Las versiones que se usaron para realizar las pruebas fueron las siguientes:
+
+* calabash-android: 0.9.5
+* Ruby 2.3.1
+* Android API 26
+
 #### Calendula
 
+Para Calendula se hicieron pruebas sobre la creación de pacientes y de rutinas en la aplicación al igual que su eliminación. Para iniciar las pruebas sobre la aplicación se tiene que correr el siguiente comando en la carpeta ***~/TesterInk/Calendula/BDT***:
+
+```
+calabash-android run ../Calendula.apk
+```
+
+Un video de ejemplo de la ejecución de las pruebas sobre la aplicación se muestra a continuación:
+
 #### Loop Habit Tracker
+
+Para Loop Habit Tracker se hicieron pruebas sobre la creación y modificación de un habito. Para iniciar las pruebas sobre la aplicación se tiene que correr el siguiente comando en la carpeta ***~/TesterInk/LoopHabitTracker/BDT***:
+
+```
+calabash-android run ../LoopHabit.apk
+```
+
+Un video de ejemplo de la ejecución de las pruebas sobre la aplicación se muestra a continuación:
