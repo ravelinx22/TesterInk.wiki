@@ -28,3 +28,7 @@ Para esta semana se realizaron pruebas del tipo random para las aplicaciones mó
 ## Semana 6
 
 Esta semana realizamos BDD Testing para las aplicaciones móviles y web haciendo uso de calabash y cucumber. Por otro lado continuamos con nuestro desarrollo con docker haciendo una contenedora en la que podemos desplegar pruebas E2E con Nightwatch. Usamos Nightwatch ya que como decidimos en la semana 2, vamos utilizar este framework ya que nos facilita correr pruebas en diferentes browsers.
+
+## Semana 7
+
+Esta semana realizamos el montaje de más contenedores de dockers usando webdriver para BDT, Random Testing y E2E para aplicaciones web. Por otro lado hubo bastantes problemas al intentar correr emuladores de android en docker lo cual llevo a que no se pudiera a cumplir en la totalidad con los objetivos propuestos para plataformas moviles, uno de los problemas es que las imagenes pesan más de 1 GB lo cual lleva a que probar sea demasiado demorado y se pierda bastante tiempo en imagenes que no funcionan. Sin embargo, desplegando los dockers en las maquinas virtuales de la universidad y probando se pudo aprovechar el ancho de banda para poder correr pruebas monkey testing en una contenedora de docker.
