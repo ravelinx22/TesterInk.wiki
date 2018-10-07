@@ -56,19 +56,19 @@ docker-compose build webdriverio
 Para correr las pruebas en chrome 800x600 correr el siguiente comando:
 
 ```
-docker-compose run bdt npm run test_small_chrome
+docker-compose run e2e npm run test_small_chrome
 ```
 
 Para correr las pruebas en chrome 1024x768 correr el siguiente comando:
 
 ```
-docker-compose run bdt npm run test_medium_chrome
+docker-compose run e2e npm run test_medium_chrome
 ```
 
 Para correr las pruebas en chrome 2048x1536 correr el siguiente comando:
 
 ```
-docker-compose run bdt npm run test_large_chrome
+docker-compose run e2e npm run test_large_chrome
 ```
 
 Para correr las pruebas en firefox correr el siguiente comando:
