@@ -14,14 +14,22 @@
 * El total de horas para este sprint será de 81 horas, la cuales se dividen en tres semanas con entregas tempranas por semana y disposición general de 27 horas.
 * Las aplicaciones objeto de pruebas son proyectos open source que no generan costo.
 
-
-
 ## Niveles y tipos de pruebas
 
 Se acuerda con el equipo la realización de **Pruebas de Sistema**, enfocadas en lo **funcional**.  Los tipos de prueba que se realizan en este sprint serán **manuales (exploratorias)** y automáticas soportando un porcentaje de la funcionalidad. Éstas prebas automáticas se ejecutarán con Cypress dado que esta herramienta nos facilita la grabación de vídeos con las pruebas ejecutadas.
 
+**Web**
 
+* E2E
+* E2E Headless
+* BDT
+* Random Testing
+* Generación de datos
 
+**Móvil**
+
+* Random Testing
+* E2E
 
 ## Descripción de las aplicaciones bajo pruebas
 
