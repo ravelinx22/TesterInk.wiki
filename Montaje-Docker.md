@@ -74,5 +74,5 @@ docker-compose run e2e npm run test_large_chrome
 Para correr las pruebas en firefox correr el siguiente comando:
 
 ```
-docker-compose run bdt npm run test_firefox
+docker-compose run e2e npm run test_firefox
 ```
