@@ -2,7 +2,7 @@
 - [[Home]]
 - [[Bitácora]]
 ***
-### Conceptos Básicos Sprint 1
+### Conceptos Básicos
 * [[Estrategia de pruebas]]
 * Exploraciones
   - [Prestashop](https://github.com/ravelinx22/TesterInk/wiki/Descripci%C3%B3n-PrestaShop-Web)
