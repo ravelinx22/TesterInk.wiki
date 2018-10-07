@@ -32,3 +32,11 @@ Esta semana realizamos BDD Testing para las aplicaciones móviles y web haciendo
 ## Semana 7
 
 Esta semana realizamos el montaje de más contenedores de dockers usando webdriver para BDT, Random Testing y E2E para aplicaciones web. Por otro lado hubo bastantes problemas al intentar correr emuladores de android en docker lo cual llevo a que no se pudiera a cumplir en la totalidad con los objetivos propuestos para plataformas moviles, uno de los problemas es que las imagenes pesan más de 1 GB lo cual lleva a que probar sea demasiado demorado y se pierda bastante tiempo en imagenes que no funcionan. Sin embargo, desplegando los dockers en las maquinas virtuales de la universidad y probando se pudo aprovechar el ancho de banda para poder correr pruebas monkey testing en una contenedora de docker.
+
+## Semana 8
+
+Esta semana se realizo más pruebas sobre la imagen de docker tracer0tong/android-emulator para poder desplegar un emulador de android dentro de un contenedor y poder correr monkey testing. Así mismo dentro del feedback recibido en clase por la entrega del sprint se propone entonces complementar las contenedoras que se tienen actualmente con reporteros para webdriver dado que la idea que se tenia anteriormente de guardar los logs de la consola de nuestra aplicación en nodejs en MongoDB para luego mostrarla en un HTML personalizado no fue posible dado que estos logs muchas veces no representan de buena manera el resultado de las pruebas.
+
+## Semana 9
+
+Esta semana agregamos pruebas de generación de datos utilizando Mockaroo y Webdriverio a una contenedora de docker. Por otro lado pudimos implementar noVNC para complementar la contenedora de docker para random testing en android y así poder ver la ejecución de la prueba en tiempo real.
