@@ -3,7 +3,6 @@
 Integrantes:
 
 * John William Sanabria Delgado
-* Julian Borrero
 * William Ravelo M
 
 Pruebas Automáticas - Universidad de los Andes.
