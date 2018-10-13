@@ -23,6 +23,8 @@ En esta versión inicial la TesterInk-Tool ejecutará pruebas WEB de tipo end to
 *Aprovisionar*. Componente encargado de instalar en la maquina los framework de pruebas necesarios y los browser registrados en cada set de automatización.
 
 
+***
+
 # ESQUEMA EJECUCIÓN FUNCIONAL
 
 ![](https://image.ibb.co/c6qGUU/Ejecucion.png)
