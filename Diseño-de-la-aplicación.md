@@ -11,7 +11,7 @@ En esta versión inicial la TesterInk-Tool ejecutará pruebas WEB de tipo end to
 
 # DIAGRAMA DE ARQUITECTURA
 
-![](https://image.ibb.co/fZouLK/Arquitectura.png)
+![](https://image.ibb.co/kudLpU/Arquitectura-V2.png)
 
 *Front*. Componente utilizado para la interface gráfica de la aplicación, en este componente se presentaran la capa visual para registrar, configurar pruebas y consultar resultados.  Tiene dependencia con el TesterInk Core para acceso a datos y el Reporter para consulta de reportes generados.
 
