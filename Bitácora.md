@@ -40,3 +40,15 @@ Esta semana se realizo más pruebas sobre la imagen de docker tracer0tong/androi
 ## Semana 9
 
 Esta semana agregamos pruebas de generación de datos utilizando Mockaroo y Webdriverio a una contenedora de docker. Por otro lado pudimos implementar noVNC para complementar la contenedora de docker para random testing en android y así poder ver la ejecución de la prueba en tiempo real.
+
+## Semana 10
+
+Esta semana se sustento el Sprint 3 en el cual se realizo la demostración del avance de la semana que fue poder correr calabash-android en una contenedora de docker para correr pruebas de tipo BDT haciendo uso noVNC para verificar visualmente que si se están ejecutando las pruebas correctamente.
+
+## Semana 11
+
+Esta semana se estuvo revisando como implementar de forma correcta mutation testing sobre las aplicaciones utilizadas en la herramienta de pruebas sin embargo no hubo éxito dado que stryker no funciono correctamente con pruebas que tienen como test runner karma.
+
+## Semana 12
+
+Para esta semana se reformo la forma en que se corren las pruebas, ahora se tiene que hacer uso de un archivo JSON donde se encuentra la configuración sobre que tipo de pruebas correr. También se habilito la opción de correr varias pruebas seguidas una vez especificadas en el JSON. Finalmente se realizo un generador VRT que crea un archivo html con la plantilla que va a tener el reporte VRT.
