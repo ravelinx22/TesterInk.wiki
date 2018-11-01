@@ -52,3 +52,7 @@ Esta semana se estuvo revisando como implementar de forma correcta mutation test
 ## Semana 12
 
 Para esta semana se reformo la forma en que se corren las pruebas, ahora se tiene que hacer uso de un archivo JSON donde se encuentra la configuración sobre que tipo de pruebas correr. También se habilito la opción de correr varias pruebas seguidas una vez especificadas en el JSON. Finalmente se realizo un generador VRT que crea un archivo html con la plantilla que va a tener el reporte VRT.
+
+## Semana 13
+
+Esta semana se agrego mutation testing para aplicaciones móviles con MutAPK a una contenedora de docker y luego a la herramienta de pruebas. Así mismo se empezó a hacer uso de MongoDB para guardar un historial de las ejecuciones realizadas por el usuario al igual que el estado de la misma, una vez completada la ejecución se procede a mover todos los reportes generados a una sola carpeta unificada para cada ejecución dentro de la carpeta /reports pensando a futuro unificar donde estos reportes se van a mostrar en un solo index.html.
